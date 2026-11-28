@@ -1,0 +1,15 @@
+{
+  "games": [
+    {
+      "id": "game-one",
+      "title": "Название игры",
+      "version": "0.0.0",
+      "description": "Описание.",
+      "downloadUrl": "https://github.com",
+      "sizeBytes": 1572864000,
+      "exePath": "GameOne.exe",
+      "iconUrl": "https://githubusercontent.com",
+      "bgUrl": "https://githubusercontent.com"
+    }
+  ]
+}
